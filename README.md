@@ -2,6 +2,28 @@
 
 Multi-game arcade platform with a **zero-dependency Python 3.11+ backend** (`backend/server.py`, SQLite + HTTP API + static serving) and a React + Vite + Three.js frontend. No API keys are required.
 
+## Game Covers
+
+Cover art for each game (not gameplay screenshots).
+
+<table>
+<tr>
+<td align="center"><img src="src/assets/images/cover_temple_run_1798462705221.jpg" alt="Temple Run cover art" width="260"><br>Temple Run</td>
+<td align="center"><img src="src/assets/images/cover_criss_cross_1798460550685.jpg" alt="Criss-Cross cover art" width="260"><br>Criss-Cross</td>
+<td align="center"><img src="src/assets/images/cover_snake_game_1798460552602.jpg" alt="Snake cover art" width="260"><br>Snake</td>
+</tr>
+<tr>
+<td align="center"><img src="src/assets/images/cover_floppy_bird_1798460552463.jpg" alt="Floppy Bird cover art" width="260"><br>Floppy Bird</td>
+<td align="center"><img src="src/assets/images/cover_stack_box_1798460552074.jpg" alt="Stack-Box cover art" width="260"><br>Stack-Box</td>
+<td align="center"><img src="src/assets/images/cover_house_builder_1798460553305.jpg" alt="House Builder cover art" width="260"><br>House Builder</td>
+</tr>
+<tr>
+<td align="center"><img src="src/assets/images/cover_bowling_1798462703742.jpg" alt="Bowling cover art" width="260"><br>Bowling</td>
+<td align="center"><img src="src/assets/images/cover_darts_1798462704312.jpg" alt="Darts cover art" width="260"><br>Darts</td>
+<td align="center"><img src="src/assets/images/cover_drawing_pad_1798460553195.jpg" alt="Drawing Pad cover art" width="260"><br>Drawing Pad</td>
+</tr>
+</table>
+
 ## Games & Features
 
 - **Temple Run (3D / Three.js)** — articulated human explorer figure (`buildHumanExplorer`), ray-marched Parallax Occlusion Mapping (POM) on the gravel causeway, brick pillars, parapet walls, and obstacles, backlit leaf translucency (SSS) on canopy trees and ferns, and 3-cascade Cascaded Shadow Maps (CSM).
@@ -27,11 +49,3 @@ python backend/server.py
 ```
 
 Open http://127.0.0.1:5050
-
-Open the Vite URL shown in the terminal (`/api` requests proxy automatically to `http://127.0.0.1:5050`).
-
-## Rebuild Frontend
-
-```bash
-npm run build
-```
