@@ -18,26 +18,15 @@ Multi-game arcade platform with a **zero-dependency Python 3.11+ backend** (`bac
 
 ## Run Locally
 
-### Option A: Production (Python only — `dist/` is pre-built)
+Needs Python 3.11+ and Node.js.
 
-```bash
-python backend/server.py
-```
-
-Open `http://127.0.0.1:5050`.
-
-### Option B: Development (Python backend + Vite HMR)
-
-Terminal 1 (backend):
-```bash
-python backend/server.py
-```
-
-Terminal 2 (frontend):
 ```bash
 npm install
-npm run dev
+npm run build
+python backend/server.py
 ```
+
+Open http://127.0.0.1:5050
 
 Open the Vite URL shown in the terminal (`/api` requests proxy automatically to `http://127.0.0.1:5050`).
 
